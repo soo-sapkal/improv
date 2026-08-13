@@ -1,0 +1,59 @@
+/*
+ * Personal Time OS — design tokens & base theme (dark, spec §58)
+ * Mirrors AppTheme in the original Flutter docs.
+ */
+
+:root {
+  /* Brand */
+  --color-primary: #6366f1; /* Indigo */
+  --color-surface: #1e1e2e;
+  --color-background: #13131f;
+  --color-on-surface: #e2e8f0;
+  --color-muted: #64748b;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  /* Commitment palette — indexed by colorIndex */
+  --commitment-0: #6366f1; /* Indigo */
+  --commitment-1: #22c55e; /* Green */
+  --commitment-2: #f59e0b; /* Amber */
+  --commitment-3: #ec4899; /* Pink */
+  --commitment-4: #14b8a6; /* Teal */
+  --commitment-5: #f97316; /* Orange */
+  --commitment-6: #8b5cf6; /* Violet */
+  --commitment-7: #06b6d4; /* Cyan */
+
+  /* Radii */
+  --radius-card: 16px;
+  --radius-sheet: 24px;
+
+  /* Type */
+  --font-display: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  background: var(--color-background);
+  color: var(--color-on-surface);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior-y: none;
+}
+
+/* Utility: timer digits — tabular figures prevent jitter */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
